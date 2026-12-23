@@ -1,0 +1,39 @@
+# Instrukcje dla agenta AI (lokalne)
+AGENTS.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Środowiska wirtualne
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dane i cache Hugging Face
+data/
+.cache/
+
+# Modele i wyniki treningu
+models/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.joblib
+*.pkl
+
+# Sekrety
+.env
+
+# IDE / system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

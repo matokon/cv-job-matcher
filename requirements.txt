@@ -1,4 +1,5 @@
-datasets
+datasets>=3
 pandas
 matplotlib
 jupyter
+scikit-learn
